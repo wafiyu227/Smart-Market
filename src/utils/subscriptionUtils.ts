@@ -96,7 +96,7 @@ export const getDaysRemaining = (shop) => {
 
   const endDate = new Date(shop.subscription_end_date);
   const today = new Date();
-  const diffTime = endDate - today;
+  const diffTime = endDate.getTime() - today.getTime();
   const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
 
   return diffDays > 0 ? diffDays : 0;
