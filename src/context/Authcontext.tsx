@@ -1,9 +1,4 @@
-import {
-  createContext,
-  useContext,
-  useEffect,
-  useState,
-} from "react";
+import { createContext, useContext, useEffect, useState } from "react";
 import type { PropsWithChildren } from "react";
 import type { Session, User } from "@supabase/supabase-js";
 import { supabase } from "../lib/supabaseClient";
@@ -95,9 +90,7 @@ export const AuthProvider = ({ children }: PropsWithChildren) => {
   };
 
   return (
-    <AuthContext.Provider
-      value={{ user, signUp, signIn, signOut, loading }}
-    >
+    <AuthContext.Provider value={{ user, signUp, signIn, signOut, loading }}>
       {!loading && children}
     </AuthContext.Provider>
   );

@@ -57,6 +57,8 @@ img { max-width: 100%; }
 [class~="text-gray-600"], [class~="text-gray-500"], [class~="text-gray-400"] { color: var(--sage-ink) !important; }
 [class~="bg-indigo-50"], [class~="bg-indigo-100"], [class~="bg-purple-50"], [class~="bg-purple-100"] { background-color: #e7ede6 !important; }
 [class~="text-indigo-100"], [class~="text-indigo-200"], [class~="text-indigo-300"], [class~="text-indigo-400"], [class~="text-indigo-500"], [class~="text-indigo-600"], [class~="text-indigo-700"], [class~="text-indigo-800"], [class~="text-indigo-900"], [class~="text-purple-600"], [class~="text-purple-800"] { color: var(--forest) !important; }
+/* The light indigo utility is used for supporting copy on dark banners. */
+[class~="text-indigo-100"] { color: #edf3ed !important; }
 [class~="border-indigo-100"], [class~="border-indigo-200"] { border-color: #cbd6c9 !important; }
 [class~="bg-indigo-500"], [class~="bg-indigo-600"], [class~="bg-indigo-700"], [class~="bg-indigo-800"], [class~="bg-purple-600"], [class~="bg-purple-700"] { background-color: var(--forest) !important; }
 [class~="bg-blue-50"], [class~="bg-blue-100"] { background-color: #e7ede6 !important; }
@@ -65,15 +67,23 @@ img { max-width: 100%; }
 [class~="hover:text-indigo-600"]:hover, [class~="hover:text-indigo-700"]:hover { color: var(--forest) !important; }
 [class~="focus:ring-indigo-500"]:focus { --tw-ring-color: var(--forest) !important; }
 
-/* Replace old promotional gradients with a confident, solid brand anchor. */
-[class*="from-indigo-"], [class*="from-purple-"], [class*="via-purple-"] {
+/* Gradient headings need an opaque text color even when background images
+   are unavailable. Keep utility backgrounds intact on cards and buttons. */
+[class~="bg-clip-text"][class~="text-transparent"] {
   background-image: none !important;
-  background-color: var(--forest) !important;
+  background-color: transparent !important;
+  color: var(--forest) !important;
+  -webkit-text-fill-color: var(--forest);
 }
-[class*="from-indigo-50"] { background-color: var(--ivory) !important; }
-[class*="from-yellow-"], [class*="from-amber-"] {
-  background-image: none !important;
-  background-color: var(--terracotta) !important;
+
+/* Muted utility text needs a lighter tone on the dark footer surface. */
+footer[class~="bg-gray-900"] [class~="text-gray-400"],
+footer[class~="bg-gray-900"] [class~="text-gray-500"] {
+  color: #d1d5db !important;
+}
+footer[class~="bg-gray-900"] a:hover,
+footer[class~="bg-gray-900"] a:focus-visible {
+  color: #fff !important;
 }
 
 /* Controls and cards share consistent tactile details across marketplace and admin views. */

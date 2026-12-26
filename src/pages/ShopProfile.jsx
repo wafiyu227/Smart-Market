@@ -493,7 +493,7 @@ export default function ShopProfile() {
                       <Package className="w-16 h-16 text-gray-400" />
                     </div>
                   )}
-                  <div className="absolute top-3 right-3 bg-white rounded-full p-2 shadow-lg opacity-0 group-hover:opacity-100 transition-opacity">
+                  <div className="absolute top-3 right-3 bg-white rounded-full p-2 shadow-lg">
                     <Heart className="w-5 h-5 text-gray-600 hover:text-red-500 transition-colors" />
                   </div>
                 </div>
