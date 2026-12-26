@@ -2,6 +2,24 @@
 
 Smart Market is a marketplace for Ghanaian businesses to create online storefronts and for customers to discover local shops and products. Customers can browse by product, category, and location, then contact sellers directly through WhatsApp.
 
+## Learning and migration
+
+I originally built Smart Market primarily with React and JavaScript. After learning TypeScript, I started migrating this existing project to TypeScript to put my new skills into practice.
+
+I learn by building. Working on a project I already know helps me understand TypeScript in real situations and become more comfortable using it. The migration is ongoing, so the codebase currently includes both JavaScript and TypeScript.
+
+The migration is happening incrementally. Existing React components can remain in JSX while I add types to shared state, hooks, and utilities and gradually migrate other components to TSX.
+
+## Technology
+
+- React 19 and React Router
+- JavaScript (JSX) and TypeScript (TS/TSX), with migration in progress
+- Vite 7
+- Tailwind CSS
+- Supabase Authentication, database, and Storage
+- Paystack Inline for payments
+- `vite-plugin-pwa` for PWA support
+
 **Live demo:** [smart-market-gamma.vercel.app](https://smart-market-gamma.vercel.app/)
 
 ## Features
@@ -15,15 +33,6 @@ Smart Market is a marketplace for Ghanaian businesses to create online storefron
 - Pro subscriptions paid through Paystack (GHS)
 - Admin pages for managing shops, users, reports, analytics, and settings
 - Responsive interface and installable Progressive Web App (PWA)
-
-## Technology
-
-- React 19 and React Router
-- Vite 7
-- Tailwind CSS
-- Supabase Authentication, database, and Storage
-- Paystack Inline for payments
-- `vite-plugin-pwa` for PWA support
 
 ## Getting started
 
@@ -73,6 +82,7 @@ Smart Market is a marketplace for Ghanaian businesses to create online storefron
 | `npm run build` | Create a production build in `dist/` |
 | `npm run preview` | Preview the production build locally |
 | `npm run lint` | Run ESLint |
+| `npm run typecheck` | Run TypeScript checks without emitting files |
 
 ## Project structure
 
