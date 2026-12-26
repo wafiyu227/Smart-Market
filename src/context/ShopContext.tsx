@@ -3,7 +3,7 @@ import { createContext, useContext, useState, useEffect } from "react";
 import { supabase } from "../lib/supabaseClient";
 import { useAuth } from "./Authcontext";
 
-const ShopContext = createContext();
+const ShopContext = createContext(null);
 
 export const ShopProvider = ({ children }) => {
   const { user } = useAuth();
